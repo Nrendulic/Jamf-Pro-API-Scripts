@@ -1,0 +1,20 @@
+# macOS
+.DS_Store
+._*
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.python-version
+
+# Credentials and exports that must never be committed
+*.pfx
+*.p12
+*.key
+*.pem
+*.vpptoken
+*.mobileconfig
+.env
+*_credentials*
+*Credentials*

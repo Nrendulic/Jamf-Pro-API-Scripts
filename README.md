@@ -1,0 +1,34 @@
+# Jamf Pro API Scripts
+
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
+Bash and PowerShell scripts that call the Jamf Pro APIs (Classic API and Jamf Pro API) for everyday administration: getting tokens, managing static groups, sending MDM commands, repairing the management framework, checking managed software updates and making bulk changes.
+
+## Before you run anything
+
+- **Fill in the placeholders.** Values such as `https://yourinstance.jamfcloud.com`, `user12` or `REDACTED_PASSWORD_2` stand in for your own server, accounts and credentials.
+- **Keep credentials out of scripts.** Prefer Jamf Pro API Roles and Clients with only the privileges a script needs, and pass secrets as script parameters, environment variables or prompts rather than saving them in the file.
+- **Test first.** Run against a test instance or a test Mac before production. Scripts marked *Destructive* delete data.
+
+Run them from an admin Mac or Linux host with `curl` (some also use `jq`, `xmllint` or `plutil`). Most read the server URL and credentials from variables at the top of the script; a few prompt for them.
+
+## Contents
+
+<!-- CONTENTS:START -->
+### [Auth-Templates](Auth-Templates)
+
+Authentication starting points for API scripts.
+
+| File | What it does |
+|---|---|
+| [`API_Roles_And_Clients.sh`](Auth-Templates/API_Roles_And_Clients.sh) | Get an access token with an API client ID and secret (API Roles and Clients) |
+| [`API_Template.sh`](Auth-Templates/API_Template.sh) | Script template: get a token, call the API, invalidate the token |
+| [`Get_Bearer_Token.sh`](Auth-Templates/Get_Bearer_Token.sh) | Get a bearer token with basic auth |
+| [`Get_Bearer_Token_Basic_Auth.sh`](Auth-Templates/Get_Bearer_Token_Basic_Auth.sh) | Get a bearer token, then query buildings with the Classic and Jamf Pro APIs |
+| [`Get_Bearer_Token_OAuth.ps1`](Auth-Templates/Get_Bearer_Token_OAuth.ps1) | PowerShell: get an OAuth access token from API client credentials |
+| [`Prompt_For_API_Auth.sh`](Auth-Templates/Prompt_For_API_Auth.sh) | Prompt for the instance URL and credentials, then fetch any Classic API object |
+<!-- CONTENTS:END -->
+
+## License
+
+[MIT](LICENSE). Provided as-is, without warranty. These are personal scripts, not official Jamf products.
