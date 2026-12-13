@@ -27,6 +27,14 @@ Authentication starting points for API scripts.
 | [`Get_Bearer_Token_Basic_Auth.sh`](Auth-Templates/Get_Bearer_Token_Basic_Auth.sh) | Get a bearer token, then query buildings with the Classic and Jamf Pro APIs |
 | [`Get_Bearer_Token_OAuth.ps1`](Auth-Templates/Get_Bearer_Token_OAuth.ps1) | PowerShell: get an OAuth access token from API client credentials |
 | [`Prompt_For_API_Auth.sh`](Auth-Templates/Prompt_For_API_Auth.sh) | Prompt for the instance URL and credentials, then fetch any Classic API object |
+
+### [Groups](Groups)
+
+Static group membership.
+
+| File | What it does |
+|---|---|
+| [`Add_Computers_To_Static_Group_By_ID.sh`](Groups/Add_Computers_To_Static_Group_By_ID.sh) | Add computers to a static group by computer ID |
 <!-- CONTENTS:END -->
 
 ## License
