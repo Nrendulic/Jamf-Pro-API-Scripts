@@ -35,6 +35,7 @@ Static group membership.
 | File | What it does |
 |---|---|
 | [`Add_Computers_To_Static_Group_By_ID.sh`](Groups/Add_Computers_To_Static_Group_By_ID.sh) | Add computers to a static group by computer ID |
+| [`Add_Computers_To_Static_Group_OAuth.sh`](Groups/Add_Computers_To_Static_Group_OAuth.sh) | Add computers to a static group by name, with API client credentials |
 <!-- CONTENTS:END -->
 
 ## License
