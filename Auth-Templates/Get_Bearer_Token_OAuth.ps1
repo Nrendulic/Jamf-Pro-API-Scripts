@@ -1,7 +1,7 @@
 # Set Jamf Pro URL and OAuth Client Credentials
-$JamfUrl = "https://yourdomain.jamfcloud.com"
-$ClientId = "<your_client_id>"
-$ClientSecret = "<your_client_secret>"
+$JamfUrl = "https://yourInstance.jamfcloud.com"
+$ClientId = "yourClientId"
+$ClientSecret = "yourClientSecret"
 
 # Create authentication header
 $Headers = @{
@@ -19,12 +19,12 @@ $Body = @{
 $Response = Invoke-RestMethod -Method Post -Uri "$JamfUrl/api/oauth/token" -Headers $Headers -Body $Body
 
 # Display the access token
-$AccessToken = $Response.access_token
-Write-Output "Access Token: $AccessToken"
+$BearerToken = $Response.access_token
+Write-Output "Access Token: $BearerToken"
 
 # Optional: Add the token to Authorization header for future use
 $AuthHeader = @{
-    "Authorization" = "Bearer $AccessToken"
+    "Authorization" = "Bearer $BearerToken"
     "Accept"        = "application/json"
 }
 

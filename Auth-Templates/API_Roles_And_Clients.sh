@@ -1,19 +1,19 @@
 #!/bin/bash
 
 
-url="https://server.jamfcloud.com"
-client_secret="REDACTED_SECRET_2"
-client_id="REDACTED_CLIENT_ID_2"
+jamfUrl="https://yourInstance.jamfcloud.com"
+clientSecret="yourClientSecret"
+clientId="yourClientId"
 
 getAccessToken() {
-	response=$(curl --silent --location --request POST "${url}/api/oauth/token" \
+	tokenResponse=$(curl --silent --location --request POST "${jamfUrl}/api/oauth/token" \
 		--header "Content-Type: application/x-www-form-urlencoded" \
-		--data-urlencode "client_id=${client_id}" \
+		--data-urlencode "client_id=${clientId}" \
 		--data-urlencode "grant_type=client_credentials" \
-		--data-urlencode "client_secret=${client_secret}")
-	access_token=$(echo "$response" | plutil -extract access_token raw -)
+		--data-urlencode "client_secret=${clientSecret}")
+	bearerToken=$(echo "$tokenResponse" | plutil -extract access_token raw -)
 }
 
 getAccessToken 
 
-/usr/bin/curl --silent --header "authorization: Bearer ${access_token}" -H "Content-Type: application/xml" "$url"/JSSResource/computers
+/usr/bin/curl --silent --header "authorization: Bearer ${bearerToken}" -H "Content-Type: application/xml" "$jamfUrl"/JSSResource/computers

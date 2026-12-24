@@ -1,18 +1,18 @@
 #!/bin/bash
 
 # Jamf Pro settings
-jamfURL="https://JSSURL.jamfcloud.com"
-clientID="YOUR_CLIENT_ID"
-clientSecret="YOUR_CLIENT_SECRET"
-staticGroup="STATIC_GROUP_NAME"
+jamfUrl="https://yourInstance.jamfcloud.com"
+clientId="yourClientId"
+clientSecret="yourClientSecret"
+staticGroup="staticGroupName"
 
 # List of computer names (more user-friendly than IDs)
-computers=("ComputerName1" "ComputerName2" "ComputerName3")
+computers=("computerName1" "computerName2" "computerName3")
 
 # Function: Get Bearer Token
 getBearerToken() {
-  response=$(curl -s -X POST "${jamfURL}/api/v1/auth/token" \
-    -u "${clientID}:${clientSecret}")
+  response=$(curl -s -X POST "${jamfUrl}/api/v1/auth/token" \
+    -u "${clientId}:${clientSecret}")
   bearerToken=$(echo "${response}" | awk -F '"' '/token/{print $4}')
   echo "${bearerToken}"
 }
@@ -21,7 +21,7 @@ getBearerToken() {
 getComputerID() {
   local computerName="$1"
   id=$(curl -s -H "Authorization: Bearer ${bearer}" -H "Accept: application/json" \
-    "${jamfURL}/JSSResource/computers/name/$(echo ${computerName} | sed 's/ /%20/g')" | \
+    "${jamfUrl}/JSSResource/computers/name/$(echo ${computerName} | sed 's/ /%20/g')" | \
     awk -F '[:,}]' '/"id":/{print $2; exit}')
   echo "${id}"
 }
@@ -44,10 +44,10 @@ for computer in "${computers[@]}"; do
     -H "Content-Type: text/xml" \
     -X PUT \
     -d "${groupData}" \
-    "${jamfURL}/JSSResource/computergroups/name/$(echo ${staticGroup} | sed 's/ /%20/g')")
+    "${jamfUrl}/JSSResource/computergroups/name/$(echo ${staticGroup} | sed 's/ /%20/g')")
 
   echo "Added ${computer} (ID: ${computerID}) to group ${staticGroup}"
 done
 
 # Invalidate token after use (good practice)
-curl -s -X POST "${jamfURL}/api/v1/auth/invalidate-token" -H "Authorization: Bearer ${bearer}" >/dev/null
+curl -s -X POST "${jamfUrl}/api/v1/auth/invalidate-token" -H "Authorization: Bearer ${bearer}" >/dev/null
