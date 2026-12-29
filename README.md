@@ -38,6 +38,14 @@ Authentication starting points for API scripts.
 | [`Get_Bearer_Token_OAuth.ps1`](Auth-Templates/Get_Bearer_Token_OAuth.ps1) | PowerShell: get an OAuth access token from API client credentials |
 | [`Prompt_For_API_Auth.sh`](Auth-Templates/Prompt_For_API_Auth.sh) | Prompt for the instance URL and credentials, then fetch any Classic API object |
 
+### [Computers](Computers)
+
+Computer records.
+
+| File | What it does |
+|---|---|
+| [`Update_Device_Serial.sh`](Computers/Update_Device_Serial.sh) | Change the serial number on a computer record |
+
 ### [Groups](Groups)
 
 Static group membership.
