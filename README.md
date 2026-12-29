@@ -50,6 +50,14 @@ Send and audit MDM commands.
 | [`Lock_Computers_By_Name.sh`](MDM-Commands/Lock_Computers_By_Name.sh) | Send Device Lock to computers looked up by name |
 | [`Reset_Recovery_Lock.sh`](MDM-Commands/Reset_Recovery_Lock.sh) | Clear the Recovery Lock password on a computer |
 | [`Set_Recovery_Lock_Apple_Silicon.sh`](MDM-Commands/Set_Recovery_Lock_Apple_Silicon.sh) | Set a Recovery Lock password on Apple silicon Macs |
+
+### [Software-Updates](Software-Updates)
+
+Managed software updates.
+
+| File | What it does |
+|---|---|
+| [`Cancel_DDM_Software_Update_Commands.sh`](Software-Updates/Cancel_DDM_Software_Update_Commands.sh) | Cancel pending DDM software update plans |
 <!-- CONTENTS:END -->
 
 ## License
