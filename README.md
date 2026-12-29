@@ -49,6 +49,7 @@ Send and audit MDM commands.
 | [`Lock_Computers.sh`](MDM-Commands/Lock_Computers.sh) | Send Device Lock to a list of computer IDs |
 | [`Lock_Computers_By_Name.sh`](MDM-Commands/Lock_Computers_By_Name.sh) | Send Device Lock to computers looked up by name |
 | [`Reset_Recovery_Lock.sh`](MDM-Commands/Reset_Recovery_Lock.sh) | Clear the Recovery Lock password on a computer |
+| [`Set_Recovery_Lock_Apple_Silicon.sh`](MDM-Commands/Set_Recovery_Lock_Apple_Silicon.sh) | Set a Recovery Lock password on Apple silicon Macs |
 <!-- CONTENTS:END -->
 
 ## License
