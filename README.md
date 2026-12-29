@@ -15,6 +15,14 @@ Run them from an admin Mac or Linux host with `curl` (some also use `jq`, `xmlli
 ## Contents
 
 <!-- CONTENTS:START -->
+### [Apps-Patch](Apps-Patch)
+
+Patch titles and app records.
+
+| File | What it does |
+|---|---|
+| [`Delete_Patch_Title.sh`](Apps-Patch/Delete_Patch_Title.sh) | Delete a patch software title by ID |
+
 ### [Auth-Templates](Auth-Templates)
 
 Authentication starting points for API scripts.
