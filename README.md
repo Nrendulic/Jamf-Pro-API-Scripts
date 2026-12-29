@@ -96,6 +96,7 @@ Create or delete objects in bulk.
 | File | What it does |
 |---|---|
 | [`Create_Departments.sh`](Objects-Bulk/Create_Departments.sh) | Create departments from a list |
+| [`Delete_All_Classes.sh`](Objects-Bulk/Delete_All_Classes.sh) | Delete every class (bearer token). Destructive |
 
 ### [Software-Updates](Software-Updates)
 
