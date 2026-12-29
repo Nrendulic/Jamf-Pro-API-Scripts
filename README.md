@@ -54,6 +54,7 @@ Redeploy or renew the Jamf management framework.
 |---|---|
 | [`Binary_Self_Heal.sh`](Framework-Self-Heal/Binary_Self_Heal.sh) | Redeploy the Jamf binary to a list of computer IDs |
 | [`Binary_Self_Heal_Smart_Group.sh`](Framework-Self-Heal/Binary_Self_Heal_Smart_Group.sh) | Redeploy the Jamf binary to every computer in a smart group |
+| [`Renew_Framework_By_Device_ID.sh`](Framework-Self-Heal/Renew_Framework_By_Device_ID.sh) | Renew the MDM framework for a list of computer IDs |
 
 ### [Groups](Groups)
 
