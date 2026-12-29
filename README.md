@@ -46,6 +46,7 @@ Send and audit MDM commands.
 | File | What it does |
 |---|---|
 | [`Get_All_Computer_Wipe_Commands.sh`](MDM-Commands/Get_All_Computer_Wipe_Commands.sh) | List every Erase Device command sent to computers |
+| [`Lock_Computers.sh`](MDM-Commands/Lock_Computers.sh) | Send Device Lock to a list of computer IDs |
 <!-- CONTENTS:END -->
 
 ## License
