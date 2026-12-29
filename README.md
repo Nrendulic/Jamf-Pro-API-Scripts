@@ -89,6 +89,14 @@ Mobile device records.
 | [`Delete_Mobile_Device.sh`](Mobile-Devices/Delete_Mobile_Device.sh) | Delete a mobile device record, with confirmation. Destructive |
 | [`Get_Mobile_Device_App.sh`](Mobile-Devices/Get_Mobile_Device_App.sh) | Fetch a mobile device app record by ID |
 
+### [Objects-Bulk](Objects-Bulk)
+
+Create or delete objects in bulk.
+
+| File | What it does |
+|---|---|
+| [`Create_Departments.sh`](Objects-Bulk/Create_Departments.sh) | Create departments from a list |
+
 ### [Software-Updates](Software-Updates)
 
 Managed software updates.
