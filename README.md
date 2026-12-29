@@ -23,6 +23,7 @@ Patch titles and app records.
 |---|---|
 | [`Delete_Patch_Title.sh`](Apps-Patch/Delete_Patch_Title.sh) | Delete a patch software title by ID |
 | [`Update_App_Short_Version.sh`](Apps-Patch/Update_App_Short_Version.sh) | Change the short version on a mobile device app record |
+| [`Update_App_Version.sh`](Apps-Patch/Update_App_Version.sh) | Update the version of a Mac or mobile app record (Classic API, bearer token) |
 
 ### [Auth-Templates](Auth-Templates)
 
