@@ -22,6 +22,7 @@ Patch titles and app records.
 | File | What it does |
 |---|---|
 | [`Delete_Patch_Title.sh`](Apps-Patch/Delete_Patch_Title.sh) | Delete a patch software title by ID |
+| [`Update_App_Short_Version.sh`](Apps-Patch/Update_App_Short_Version.sh) | Change the short version on a mobile device app record |
 
 ### [Auth-Templates](Auth-Templates)
 
