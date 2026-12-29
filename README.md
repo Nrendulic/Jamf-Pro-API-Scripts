@@ -38,6 +38,14 @@ Static group membership.
 | [`Add_Computers_To_Static_Group_OAuth.sh`](Groups/Add_Computers_To_Static_Group_OAuth.sh) | Add computers to a static group by name, with API client credentials |
 | [`Add_Computers_To_Static_Group_Prompt.sh`](Groups/Add_Computers_To_Static_Group_Prompt.sh) | Add computers to a static group by name, prompting for the details |
 | [`Add_Users_To_Static_Group.sh`](Groups/Add_Users_To_Static_Group.sh) | Add users to a static user group |
+
+### [MDM-Commands](MDM-Commands)
+
+Send and audit MDM commands.
+
+| File | What it does |
+|---|---|
+| [`Get_All_Computer_Wipe_Commands.sh`](MDM-Commands/Get_All_Computer_Wipe_Commands.sh) | List every Erase Device command sent to computers |
 <!-- CONTENTS:END -->
 
 ## License
