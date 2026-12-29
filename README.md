@@ -59,6 +59,7 @@ Managed software updates.
 |---|---|
 | [`Cancel_DDM_Software_Update_Commands.sh`](Software-Updates/Cancel_DDM_Software_Update_Commands.sh) | Cancel pending DDM software update plans |
 | [`View_All_OS_Update_Info.sh`](Software-Updates/View_All_OS_Update_Info.sh) | Show managed software update status for all computers |
+| [`View_Specific_OS_Update_Info.sh`](Software-Updates/View_Specific_OS_Update_Info.sh) | Show managed software update status for one computer |
 <!-- CONTENTS:END -->
 
 ## License
