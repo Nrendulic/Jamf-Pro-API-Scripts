@@ -46,6 +46,14 @@ Computer records.
 |---|---|
 | [`Update_Device_Serial.sh`](Computers/Update_Device_Serial.sh) | Change the serial number on a computer record |
 
+### [Framework-Self-Heal](Framework-Self-Heal)
+
+Redeploy or renew the Jamf management framework.
+
+| File | What it does |
+|---|---|
+| [`Binary_Self_Heal.sh`](Framework-Self-Heal/Binary_Self_Heal.sh) | Redeploy the Jamf binary to a list of computer IDs |
+
 ### [Groups](Groups)
 
 Static group membership.
