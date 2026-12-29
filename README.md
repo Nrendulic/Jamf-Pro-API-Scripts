@@ -69,6 +69,14 @@ Send and audit MDM commands.
 | [`Reset_Recovery_Lock.sh`](MDM-Commands/Reset_Recovery_Lock.sh) | Clear the Recovery Lock password on a computer |
 | [`Set_Recovery_Lock_Apple_Silicon.sh`](MDM-Commands/Set_Recovery_Lock_Apple_Silicon.sh) | Set a Recovery Lock password on Apple silicon Macs |
 
+### [Mobile-Devices](Mobile-Devices)
+
+Mobile device records.
+
+| File | What it does |
+|---|---|
+| [`Delete_Mobile_Device.sh`](Mobile-Devices/Delete_Mobile_Device.sh) | Delete a mobile device record, with confirmation. Destructive |
+
 ### [Software-Updates](Software-Updates)
 
 Managed software updates.
