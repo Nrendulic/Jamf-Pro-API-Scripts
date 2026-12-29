@@ -76,6 +76,7 @@ Mobile device records.
 | File | What it does |
 |---|---|
 | [`Delete_Mobile_Device.sh`](Mobile-Devices/Delete_Mobile_Device.sh) | Delete a mobile device record, with confirmation. Destructive |
+| [`Get_Mobile_Device_App.sh`](Mobile-Devices/Get_Mobile_Device_App.sh) | Fetch a mobile device app record by ID |
 
 ### [Software-Updates](Software-Updates)
 
