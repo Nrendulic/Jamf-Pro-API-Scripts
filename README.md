@@ -53,6 +53,7 @@ Redeploy or renew the Jamf management framework.
 | File | What it does |
 |---|---|
 | [`Binary_Self_Heal.sh`](Framework-Self-Heal/Binary_Self_Heal.sh) | Redeploy the Jamf binary to a list of computer IDs |
+| [`Binary_Self_Heal_Smart_Group.sh`](Framework-Self-Heal/Binary_Self_Heal_Smart_Group.sh) | Redeploy the Jamf binary to every computer in a smart group |
 
 ### [Groups](Groups)
 
