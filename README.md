@@ -97,6 +97,7 @@ Create or delete objects in bulk.
 |---|---|
 | [`Create_Departments.sh`](Objects-Bulk/Create_Departments.sh) | Create departments from a list |
 | [`Delete_All_Classes.sh`](Objects-Bulk/Delete_All_Classes.sh) | Delete every class (bearer token). Destructive |
+| [`Delete_Classes_Basic_Auth.sh`](Objects-Bulk/Delete_Classes_Basic_Auth.sh) | Delete every class (basic auth). Destructive |
 
 ### [Software-Updates](Software-Updates)
 
